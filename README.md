@@ -1,12 +1,12 @@
-# 🦷 Dental Healthcare System
+#  Dental Healthcare System
 
 A full-stack web application designed to simplify dental healthcare services and help patients find suitable dental specialists.
 
-## 📌 Project Overview
+##  Project Overview
 
 The Dental Healthcare System provides a platform for patients to access dental services, manage appointments, and find suitable dental specialists through a rule-based recommendation system.
 
-## ✨ Features
+##  Features
 
 - Patient Registration and Login
 - Dentist Authentication
@@ -15,7 +15,7 @@ The Dental Healthcare System provides a platform for patients to access dental s
 - Dentist Specialist Recommendation
 - User-Friendly Interface
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 ### Frontend
 - React
@@ -32,15 +32,15 @@ The Dental Healthcare System provides a platform for patients to access dental s
 ### Database
 - MySQL
 
-## 🧠 Recommendation System
+##  Recommendation System
 
 The application uses a rule-based recommendation approach to suggest suitable dental specialists based on predefined conditions.
 
-## 📂 Project Structure
+##  Project Structure
 
 - dental-frontend – Frontend application
 - dental-backend – Backend application
 
-## 🎓 Project Information
+##  Project Information
 
 Academic Full-Stack Development Project.
